@@ -164,7 +164,7 @@ export default function Services({ onOpenBrief }: ServicesProps) {
               </div>
               <div className="pt-6 border-t border-brand-border/60 mt-4 flex gap-2">
                 <a
-                  href="https://ariwebsite-portfolio-118095867253.europe-west2.run.app"
+                  href="https://secret-keeper-336541522630.europe-west1.run.app/"
                   target="_blank"
                   rel="noreferrer"
                   className="flex-1 py-2.5 bg-brand-bg hover:bg-brand-card-light text-white border border-brand-border hover:border-acc-blue/40 text-center font-display font-bold text-xs rounded-xl inline-flex items-center justify-center gap-1 transition-colors"
@@ -192,7 +192,7 @@ export default function Services({ onOpenBrief }: ServicesProps) {
               </div>
               <div className="pt-6 border-t border-brand-border/60 mt-4 flex gap-2">
                 <a
-                  href="https://ariwebsite-portfolio-118095867253.europe-west2.run.app"
+                  href="https://ais-pre-zwdthn4j4tyzwjiwpwu6cc-371536075499.europe-west3.run.app/#/profesionalink"
                   target="_blank"
                   rel="noreferrer"
                   className="flex-1 py-2.5 bg-brand-bg hover:bg-brand-card-light text-white border border-brand-border hover:border-acc-blue/40 text-center font-display font-bold text-xs rounded-xl inline-flex items-center justify-center gap-1 transition-colors"
@@ -220,7 +220,7 @@ export default function Services({ onOpenBrief }: ServicesProps) {
               </div>
               <div className="pt-6 border-t border-brand-border/60 mt-4 flex gap-2">
                 <a
-                  href="https://ariwebsite-portfolio-118095867253.europe-west2.run.app"
+                  href="https://control-y-reserva-de-spinning-118095867253.europe-west2.run.app/"
                   target="_blank"
                   rel="noreferrer"
                   className="flex-1 py-2.5 bg-brand-bg hover:bg-brand-card-light text-white border border-brand-border hover:border-acc-blue/40 text-center font-display font-bold text-xs rounded-xl inline-flex items-center justify-center gap-1 transition-colors"
