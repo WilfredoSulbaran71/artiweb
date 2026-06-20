@@ -198,7 +198,7 @@ export default function AdminDashboard({ isOpen, onClose }: AdminDashboardProps)
                     required
                     autoFocus
                   />
-                  <p className="text-[10px] text-neutral-500 font-mono text-center mt-1">Sugerido: wilfredo2026</p>
+                  <p className="text-[10px] text-neutral-500 font-mono text-center mt-1">Sugerido: *****</p>
                 </div>
 
                 {errorMsg && (
