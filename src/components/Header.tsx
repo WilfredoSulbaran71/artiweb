@@ -23,7 +23,7 @@ export default function Header({ onOpenAdmin, onOpenBrief }: HeaderProps) {
       <div className="max-w-[1140px] mx-auto px-6 h-18 flex items-center justify-between">
         {/* Brand Logo & Name */}
         <a href="#" className="flex items-center gap-2.5 group">
-          <img src="/image/logo-artiwebsite.png" alt="Logo Artiwebsite" className="h-[42px] w-auto object-contain" />
+          <img src="/image/logo-artiwebsite.jpeg" alt="Logo Artiwebsite" className="h-[42px] w-auto object-contain" />
           <div className="flex flex-col">
             <span className="font-display text-base font-extrabold text-white tracking-wider">
               Artiwebsite
