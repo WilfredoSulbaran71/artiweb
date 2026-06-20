@@ -65,7 +65,7 @@ export default function ProcessAndAbout() {
           <div className="md:col-span-4 flex items-center justify-center p-8 bg-brand-bg border border-brand-border rounded-3xl relative overflow-hidden group">
             <div className="absolute inset-0 bg-radial-[circle_40%_at_50%_50%] from-acc-teal-bright/15 to-transparent blur-[20px]" />
             <div className="relative flex flex-col items-center text-center space-y-4">
-              <Logo size={120} />
+              <img src="/image/logo-artiwebsite.png" alt="Logo Artiwebsite" className="h-[120px] w-auto object-contain" />
               <div className="space-y-1">
                 <span className="block text-xs font-mono font-bold text-acc-teal-bright tracking-widest uppercase">Artiwebsite</span>
                 <span className="block text-[10px] text-neutral-500 font-mono">Real-time DB Solutions</span>
